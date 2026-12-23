@@ -6,8 +6,8 @@ Van de Heisteeg, Vafa, Wiesner and Wu ([2310.07213](https://arxiv.org/abs/2310.0
 
 **Scope first.**
 - This does not contradict the proposal. It concerns one way to define the species scale, which the authors of the proposal use only for D ≥ 8.
-- Later papers with authors of the proposal ([2403.18005](https://arxiv.org/abs/2403.18005), [2405.00083](https://arxiv.org/abs/2405.00083)) define Λ with a coefficient evaluated at Λ itself. The results show, with exact functions, that this step cannot be left out for R⁴ when D ≤ 7.
-- In D = 8 the authors of the proposal report the failure of the plain coefficient themselves, and repair it.
+- Later papers with authors of the proposal ([2403.18005](https://arxiv.org/abs/2403.18005), [2405.00083](https://arxiv.org/abs/2405.00083)) define Λ with a coefficient evaluated at Λ itself. The results show, with exact functions, that for R⁴ and D ≤ 7 the zero-energy coefficient cannot be used without this step, a subtraction or a replacement.
+- In D = 8 the authors of the proposal report the failure of the plain coefficient themselves, and repair it by a subtraction. They state the subtraction as a general rule, so the plain coefficient for D ≤ 7 is not their proposal.
 
 ## Results
 "Slope" is |∇Λ|²/Λ².
@@ -16,7 +16,7 @@ Van de Heisteeg, Vafa, Wiesner and Wu ([2310.07213](https://arxiv.org/abs/2310.0
 |---|---|---|
 | 7, 6, 5, 4, 3 | F takes both signs | known: Bossard and Loty, [2308.02847](https://arxiv.org/abs/2308.02847); short proof included |
 | 7, 6, 5, 4, 3 | Λ is undefined on an open set, and the slope is unbounded next to it | proved |
-| 7, 6, 5, 4, 3 | the bound fails at arbitrarily weak string coupling, for F + C with any constant C (small excess, the limit itself is right) | proved |
+| 7, 6, 5, 4, 3 | the bound fails at arbitrarily weak string coupling, on an open set of torus moduli, for F + C with any constant C (small excess, the limit itself is right) | proved |
 | 4 | one large circle: slope tends to 4/3 of the bound | proved |
 | 3 | one large circle: slope tends to 25/18 of the bound | proved |
 | 5 | one large circle: slope tends to the bound, from above in part of the moduli space | proved |
@@ -30,7 +30,7 @@ Van de Heisteeg, Vafa, Wiesner and Wu ([2310.07213](https://arxiv.org/abs/2310.0
 ## The idea
 With one large circle, a loop of Kaluza-Klein states of mass m contributes m^(D-8) to the coefficient. This is field theory and says nothing about the species scale, but for D < 7 it dominates. Read as a scale it has slope (8-D)²(D-1)/(36(D-2)), which is above 1/(D-2) for D = 4 and 3.
 
-The replacement satisfies the bound because its gradient is a weighted average of vectors that are not longer than the bound allows. This works for every convergent sum of positive terms. The R⁴ coefficient is such a sum for D = 10 and 9. For D ≤ 7 it is defined by analytic continuation, and the positivity is lost.
+The replacement satisfies the bound because its gradient is a weighted average of vectors that are not longer than the bound allows. This works for every convergent sum of positive terms that satisfy the bound one by one. The R⁴ coefficient is such a sum for D = 10 and 9. For D ≤ 7 it is defined by analytic continuation, and the positivity is lost, as Bossard and Loty point out.
 
 ## Earlier work
 The sign is due to Bossard and Loty; see also Armanini, Guerrieri and Häring ([2612.37743](https://arxiv.org/abs/2612.37743)). That light states can dominate such coefficients is in 2310.07213, 2403.18005 and 2405.00083; see also [2310.07708](https://arxiv.org/abs/2310.07708), [2501.14880](https://arxiv.org/abs/2501.14880) and [2506.03253](https://arxiv.org/abs/2506.03253). As far as we know the statements on the slope, the ratios and the replacement are new. The search covered the papers that cite the sources, most of them by title and abstract only. If you know an earlier result of this kind, please open an issue and it will be credited.
