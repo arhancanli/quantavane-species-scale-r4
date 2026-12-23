@@ -1,6 +1,6 @@
 # The R⁴ coefficient of maximal supergravity and the species scale below eight dimensions
 
-**Arhan Canli** (Quantavane). Preprint, version 1.0, 23 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1, 23 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 Van de Heisteeg, Vafa, Wiesner and Wu ([2310.07213](https://arxiv.org/abs/2310.07213)) proposed that the species scale Λ, where effective gravity breaks down, obeys |∇Λ|²/Λ² ≤ 1/(D-2) at every point of the moduli space. They tested this in D = 10, 9, 8 dimensions with the exact coefficient F of the R⁴ term in maximal supergravity, Λ = (F/F₀)^(-1/6). The paper asks what happens if the same coefficient, at zero energy, is used for D = 7, ..., 3.
 
@@ -33,7 +33,7 @@ With one large circle, a loop of Kaluza-Klein states of mass m contributes m^(D-
 The replacement satisfies the bound because its gradient is a weighted average of vectors that are not longer than the bound allows. This works for every convergent sum of positive terms that satisfy the bound one by one. The R⁴ coefficient is such a sum for D = 10 and 9. For D ≤ 7 it is defined by analytic continuation, and the positivity is lost, as Bossard and Loty point out.
 
 ## Earlier work
-The sign is due to Bossard and Loty; see also Armanini, Guerrieri and Häring ([2612.37743](https://arxiv.org/abs/2612.37743)). That light states can dominate such coefficients is in 2310.07213, 2403.18005 and 2405.00083; see also [2310.07708](https://arxiv.org/abs/2310.07708), [2501.14880](https://arxiv.org/abs/2501.14880) and [2506.03253](https://arxiv.org/abs/2506.03253). As far as we know the statements on the slope, the ratios and the replacement are new. The search covered the papers that cite the sources, most of them by title and abstract only. If you know an earlier result of this kind, please open an issue and it will be credited.
+The sign is due to Bossard and Loty; see also Armanini, Guerrieri and Häring ([2612.37743](https://arxiv.org/abs/2612.37743)). That light states can dominate such coefficients is in 2310.07213, 2403.18005 and 2405.00083; see also [2310.07708](https://arxiv.org/abs/2310.07708), [2501.14880](https://arxiv.org/abs/2501.14880) and [2506.03253](https://arxiv.org/abs/2506.03253), and Michinobu ([PTEP 2026, 113B04](https://doi.org/10.1093/ptep/ptag187)) for curvature-squared terms in four dimensions, a reference added in version 1.1. As far as we know the statements on the slope, the ratios and the replacement are new. The search covered the papers that cite the sources, most of them by title and abstract only. If you know an earlier result of this kind, please open an issue and it will be credited.
 
 ## What a reader should check
 Section 2 (which function is meant, and why its sign is not a convention), the expansions quoted in eqs. (7) and (8) of the paper, and the proof of Theorem 5.
