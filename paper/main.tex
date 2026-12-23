@@ -1,0 +1,200 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,array}
+\newtheorem{theorem}{Theorem}\newtheorem{prop}[theorem]{Proposition}\newtheorem{cor}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\La}{\Lambda}\newcommand{\eps}{\varepsilon}\newcommand{\Lap}{\Delta}\newcommand{\Z}{\mathbb Z}\newcommand{\RR}{\mathbb R}
+\newcommand{\Rf}{R^4}\newcommand{\Ms}{M_{\mathrm s}}\newcommand{\Me}{M_{11}}\newcommand{\vol}{\mathrm{vol}}\newcommand{\tr}{\mathrm{tr}}
+\emergencystretch=1.5em
+\title{The $R^4$ coefficient of maximal supergravity\\and the species scale below eight dimensions}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 23 December 2026}
+\usepackage[hyphens]{url}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Van de Heisteeg, Vafa, Wiesner and Wu proposed that the species scale $\La$ obeys $|\nabla\La|^2/\La^2\le1/(D-2)$ everywhere on the moduli space, and tested this in $D=10,9,8$ with the exact coefficient of $\Rf$ in maximal supergravity. We ask what happens if the same coefficient, at zero energy, is used in lower dimensions. For $3\le D\le7$ it is known to take negative values (Bossard and Loty). A scale read off from it is therefore undefined in an open region and has unbounded slope next to it. In $D=4$ and $3$ the bound also fails at infinite distance: when one circle becomes large, the slope tends to $4/3$ and $25/18$ of the bound, because a Kaluza--Klein threshold dominates the coefficient. $D=5$ is marginal. An additive constant in the coefficient does not change these limits. The proposal itself is not contradicted. The result shows that below eight dimensions the coefficient has to be evaluated at the species scale, as in the definitions of Bedroya, Vafa and Wu and of Bedroya, Mishra and Wiesner, or replaced. We give a replacement for $3\le D\le8$: sums over the string scales and the eleven-dimensional Planck masses of all duality frames. They are positive, smooth and duality invariant and satisfy the bound at every point. The paper has not been peer reviewed.
+\end{abstract}
+
+\section{The question and the result}
+\subsection*{The question}
+In a theory of gravity with many light particles, effective field theory fails below the Planck mass, at the species scale $\La$. It depends on the moduli $\phi$. In \cite{HVWW1,HVWW2} it is read off from the first higher-curvature term whose coefficient is known exactly. For maximal supergravity in $D$ dimensions, in Planck units, this is
+\begin{equation}\label{def}\La(\phi)=\Bigl(\frac{F(\phi)}{F_0}\Bigr)^{-1/6},\qquad F=\text{coefficient of }\Rf ,\end{equation}
+with a constant $F_0$ \cite[eq.~2.4 with $n_0=4$]{HVWW2}. The authors propose that in a consistent theory of gravity
+\begin{equation}\label{bound}\frac{|\nabla\La|^2}{\La^2}\le\frac1{D-2}\end{equation}
+at every point of the moduli space \cite[eq.~1.3]{HVWW2}, and they test it with \eqref{def} in $D=10$, $9$ and $8$. They do not use \eqref{def} for $D\le7$. In $D=8$ they find that a logarithm pushes the slope above the bound, trace it to states that belong to the effective theory, and change the definition there (Section~\ref{high}).
+
+Here we ask what the literal use of \eqref{def} gives for $3\le D\le7$, where $F$ is also known exactly \cite{GRV,Pi,GMRV}. This is a question about the coefficient as a definition of the species scale, not about the proposal \eqref{bound}. Later papers with authors of \cite{HVWW2} define $\La$ with a coefficient that depends on the energy and is evaluated at $\La$ itself \cite{BVW,BMW}. The results below show, with exact functions, that this step cannot be left out for $\Rf$ when $D\le7$.
+
+\subsection*{The result}
+\begin{center}\small\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.60\textwidth}>{\raggedright\arraybackslash}p{0.19\textwidth}@{}}\hline
+$D$ & definition \eqref{def} with the zero-energy coefficient & where\\\hline
+$10$, $9$ & positive; the bound holds & \cite{HVWW2}, Section~\ref{high}\\
+$8$ & a logarithm; the bound fails in emergent string limits & stated in \cite{HVWW2}\\
+$7,6,5,4,3$ & $F$ takes both signs & known, \cite{BL}\\
+$7,6,5,4,3$ & $\La$ undefined on an open set, slope unbounded next to it & Corollary~\ref{slope}\\
+$7,6,5,4,3$ & bound fails at arbitrarily weak string coupling, for $F+C$ with any constant $C$ & Theorem~\ref{weak}\\
+$5$ & one large circle: slope tends to the bound, from above where $F_6<0$ & Theorem~\ref{circle}\\
+$4$ & one large circle: slope tends to $4/3$ of the bound & Theorem~\ref{circle}\\
+$3$ & one large circle: slope tends to $25/18$ of the bound & Theorem~\ref{circle}\\\hline
+\end{tabular}\end{center}
+Slope always means $|\nabla\La|^2/\La^2$. Theorem~\ref{repl} gives, for $3\le D\le8$, a positive and duality-invariant function that satisfies \eqref{bound} at every point.
+
+\subsection*{Why it is true}
+In $D<8$ the loop of massless supergravitons in $\Rf$ diverges at low energy like a power, and a loop of Kaluza--Klein states of mass $m$ contributes $m^{D-8}$. The power divergence is not part of $F$. What is left after it is taken away has no reason to be positive, and at the symmetric points of the moduli space, where no massive state is light, it is negative. On the other hand, when $m\to0$ the term $m^{D-8}$ grows. For one large circle $|\nabla\log m|^2=(D-1)/(D-2)$, so a scale $\La\sim m^{(8-D)/6}$ has slope $(8-D)^2(D-1)/(36(D-2))$. This passes $1/(D-2)$ below $D=5$. Both effects belong to field theory and have nothing to do with the species scale.
+
+\subsection*{What is known and what is not claimed}
+\emph{The sign.} Bossard and Loty \cite{BL} show that the minimum of $F$ is negative for $D\le7$. They give its position in $D=7$ and $6$ (proved to be a local minimum, conjectured to be the global one), explain the sign by the vanishing average of $F$ over the moduli space, and note that this agrees with unitarity because $\Rf$ is then subleading to the one-loop term. Armanini, Guerrieri and H\"aring \cite{AGH} compare the minima down to $D=5$ with bootstrap bounds. \cite{HVWW2} cites \cite{BL} for the constant in $D=8$. Proposition~\ref{sign} is included because the short proof covers all five dimensions at once.
+
+\emph{The thresholds.} That light states contribute $m^{D-n}$ to an operator of dimension $n$ is in \cite[Section~6]{HVWW2}. \cite[Appendix~A]{BVW} notes that a coefficient without the massless threshold scales like $m^{D-2n}$ for $R^n$, and \cite[eq.~2.5]{BMW} that such a coefficient can mislead an observer who reads a species scale from it. See also \cite{CHI2,CCH}. The Laplace equation of $F$ is used for the species scale in \cite{ACI}, which stops at $D=8$ because of the negative eigenvalue and says that field-theoretic effects are expected to dominate in some limits for $D<7$.
+
+As far as we know the consequences for the slope, the ratios in $D=5,4,3$, Theorem~\ref{weak} and the replacement in Section~\ref{positive} are new. I looked at the papers that cite \cite{HVWW1,HVWW2,HVW,BL} according to INSPIRE (177 different papers for the first three), most of them by title and abstract only. If you know an earlier result of this kind, please write to the author and it will be credited.
+
+\section{Which function, and why it is unambiguous}\label{which}
+\subsection*{Units} The action is $R-|\partial\phi|^2$ with $\ell_D=1$. This is the normalisation behind the numbers in \cite{HVWW2} (for instance its eqs.~2.5 and 3.63), although its eq.~2.1 has a factor $1/2$ in front of the kinetic term. In these units \eqref{bound} reads
+\begin{equation}\label{b36}|\nabla\log F|^2\le\frac{36}{D-2}.\end{equation}
+On $SL(n)/SO(n)$, with $M$ a positive matrix of determinant one, the metric is $\frac14\tr(M^{-1}dM)^2$. The Laplacian is twice that of \cite{GRV,GMRV}.
+
+\subsection*{The function} For $3\le D\le7$ the coefficient is $F_D=2\zeta(3)$ times the Eisenstein series of $E_{11-D}$ at the string vertex with $s=3/2$ \cite{GRV,Pi,GMRV}. It is smooth, invariant under $E_{11-D}(\Z)$ and satisfies \cite[eq.~1.4]{GMRV}
+\begin{equation}\label{lap}\Lap F_D=-\frac{6(11-D)(8-D)}{D-2}\,F_D .\end{equation}
+In $D=7$, $F_7=\sum_{m\in\Z^5\setminus0}(m^TMm)^{-3/2}$. The sum diverges and is defined by analytic continuation in the exponent. The same holds for $D=6,\dots,3$, and it is this continuation that lets a sum of positive terms become negative. It is not a convention, for two reasons.
+
+\subsection*{The infrared subtraction} Take the common factor out of the four-graviton amplitude and sort the low-energy expansion by the degree in $s,t,u$. The exchange of a graviton has degree $-3$, the term $\ell_D^6F_D$ has degree $0$. A supergravity diagram with $L$ loops has degree $(D-2)L/2-3$, and an insertion of $\Rf$ or a higher operator adds a positive number. So a loop has the degree of $\Rf$ only if $(D-2)L=6$:
+\[D=8,\ L=1;\qquad D=5,\ L=2;\qquad D=4,\ L=3;\qquad D=3,\ L=6 .\]
+\begin{itemize}\setlength\itemsep{2pt}
+\item $D=8$: the one-loop term is a logarithm and $F_8$ is defined up to a constant that depends on the scale in it.
+\item $D=7$ and $6$: no loop has degree $0$. The one-loop box is finite. Its low-energy part, of degree $(D-8)/2$, is non-analytic and separated from $F_D$ by its degree. The first ultraviolet divergences are at two loops in $D=7$ (degree $2$, $D^4R^4$) and at three loops in $D=6$ (degree $3$, $D^6R^4$) \cite{Bern1,Bern2} and do not touch degree $0$. So $F_D$ is the complete term of degree $0$, without a scale or a scheme.
+\item $D=5$: the two-loop term is finite and has degree $0$. $F_5$ is defined after it is subtracted, as in \cite{AGH}.
+\item $D=4$ and $3$: infrared divergences forbid a four-graviton amplitude in the usual sense. $F_D$ then means the duality-invariant function of \cite{GRV,GMRV}.
+\end{itemize}
+Because of the last two lines, Theorems~\ref{circle} and~\ref{weak} are proved for $F_D+C$ with an arbitrary constant $C$. Corollary~\ref{slope} is a statement about $F_D$ itself: where $F_D$ is bounded from below, a large $C$ removes the zeros, but not the violations in the two theorems.
+
+The same can be seen in string perturbation theory. With $d=10-D\ge3$, the one-loop part of $F_D$ is $2\pi\int\Gamma_{d,d}$ over the fundamental domain of $SL(2,\Z)$, where $\Gamma_{d,d}=\tau_2^{d/2}(1+\dots)$ is the lattice sum. The end $\tau_2>L$ of the integral, with momenta switched on, gives for $a=\frac d2-1>0$ and $\sigma>0$ a combination of $s,t,u$
+\begin{equation}\label{ir}\int_L^\infty\tau_2^{a-1}e^{-\sigma\tau_2}\,d\tau_2=\Gamma(a)\,\sigma^{-a}-\frac{L^a}a+O(\sigma).\end{equation}
+The first term is the massless box, of degree $-a=(D-8)/2$. The second cancels the cutoff. What remains in degree $0$ is
+\begin{equation}\label{Rd}R_d=2\pi\lim_{L\to\infty}\Bigl(\int_{\tau_2<L}\Gamma_{d,d}\,\frac{d^2\tau}{\tau_2^2}-\frac{L^a}a\Bigr),\end{equation}
+and this is the continued value. Subtracting $\tau_2^{d/2}$ under the integral instead changes the result by a constant: at the square self-dual torus in $D=7$ it gives $+1.20$ and not $R_3=-16\log2=-11.09$. Such a constant is often left out as irrelevant for the dependence on the moduli. For the sign it matters, and only \eqref{Rd} is right: with any other constant the full function would obey neither \eqref{lap}, whose eigenvalue is not zero, nor U-duality, because the constant appears multiplied by a power of the coupling, see \eqref{pert}.
+
+\section{The sign, and the slope next to it}
+\begin{prop}[known, \cite{BL}]\label{sign}Let $X=G/K$ be the symmetric space of a linear real algebraic group, $\Gamma$ a lattice in $G$ and $F$ a real $\Gamma$-invariant $C^2$ function on $X$, not identically zero, with $\Lap F=-cF$ and $c>0$. Then $F$ takes positive and negative values. In particular $F_D$ does so for $3\le D\le7$.\end{prop}
+\begin{proof}A torsion-free subgroup of finite index in $\Gamma$ (Selberg) gives a connected complete manifold $Y$ of finite volume on which $F$ is defined. Suppose $F\ge0$. Then $\Lap F\le0$, and by the strong minimum principle $F>0$. Put $u=\log F$, so that $\Lap u=-c-|\nabla u|^2$. Let $\chi$ be a cutoff function with $\chi=1$ on the ball $B_r$, $\chi=0$ outside $B_{2r}$ and $|\nabla\chi|\le1/r$. Then
+\[\int_Y\chi^2(c+|\nabla u|^2)=2\int_Y\chi\,\nabla\chi\cdot\nabla u\le\int_Y\chi^2|\nabla u|^2+\int_Y|\nabla\chi|^2 .\]
+Hence $c\,\vol(B_r)\le\vol(Y)/r^2$ for all $r$, a contradiction for $r\to\infty$. The same argument applies to $-F$. For $F_D$ use \eqref{lap}; $E_{11-D}(\Z)$ is a lattice by the theorem of Borel and Harish-Chandra.\end{proof}
+Bossard and Loty use that $F_D$ is integrable; then \eqref{lap} makes its average zero. The proof above needs no growth condition.
+
+\begin{cor}\label{slope}Let $3\le D\le7$ and $F_0>0$. On the non-empty open set $F_D<0$ the definition \eqref{def} gives no positive number $\La$. On $F_D=0$ it gives $\La=\infty$. On the open set $F_D>0$ the slope is unbounded.\end{cor}
+\begin{proof}Take a geodesic of finite length from a point with $F_D>0$ to the first point where $F_D=0$. Along it $\log F_D\to-\infty$, so $|\nabla\log F_D|$ is not bounded.\end{proof}
+\noindent With $F_0<0$ the two open sets change places.
+
+
+\medskip\noindent\emph{How large is the region?} Numerically, in $D=7$, $F_7<0$ at $915$ of $1200$ random points of $SL(5,\Z)\backslash SL(5,\RR)/SO(5)$, chosen with the invariant measure: about $76$ percent of the volume, with a standard error of $1$ percent (one program). The values run down to $-9.38$ in the sample; the lowest value known is $-9.50663$, at the lattice $D_5$ \cite{BL}. $F_7$ is positive far out in each of the four limits in which one radius or coupling goes to its end and the other moduli are fixed. The negative region is the interior, where no charged state is light.
+
+\section{One large circle}
+Let the $D$-dimensional theory come from $D+1$ dimensions on a circle of radius $r$, and let $x=r/\ell_{D+1}$. The mass of the Kaluza--Klein states is $m=x^{-(D-1)/(D-2)}$ in $D$-dimensional Planck units, and $|\nabla\log x|^2=(D-2)/(D-1)$. Let $\xi(s)=\pi^{-s/2}\Gamma(s/2)\zeta(s)$. For $3\le D\le6$ and $x\to\infty$, \cite[eq.~3.9 and Table~4]{GMRV} give
+\begin{equation}\label{circ}F_D=4\pi\,\xi(8-D)\,x^{p_2}+x^{p_1}F_{D+1}+N,\qquad p_1=\frac6{D-2},\quad p_2=\frac{(8-D)(D-1)}{D-2}.\end{equation}
+Here $p_2-p_1=7-D>0$.
+The coefficients $4\pi\xi(8-D)$ are $4\zeta(2)$, $2\zeta(3)$, $4\zeta(4)/\pi$, $3\zeta(5)/\pi$ for $D=6,5,4,3$. The first two terms are the constant term of $F_D$ for the parabolic subgroup of this limit. The remainder $N$ and its derivatives decrease faster than every power of $x$, locally uniformly in the other moduli; this holds for every automorphic form minus its constant term \cite[I.2.10]{MW}. The first term is $4\pi\xi(8-D)\,m^{D-8}$, the threshold of the Kaluza--Klein states. The second is the coefficient of the $(D+1)$-dimensional theory in $D$-dimensional units.
+
+\begin{theorem}\label{circle}Let $3\le D\le6$, let $C$ be any constant and let $x\to\infty$ with the other moduli fixed. Then $F_D+C>0$ for large $x$, and
+\[\frac{|\nabla\La|^2/\La^2}{1/(D-2)}\ \longrightarrow\ \frac{(8-D)^2(D-1)}{36}=\ \frac{5}{9},\ \ 1,\ \ \frac43,\ \ \frac{25}{18}\qquad\text{for }D=6,5,4,3 .\]
+In $D=4$ and $3$ the bound \eqref{bound} therefore fails, for the scale \eqref{def}, for all large $x$. In $D=5$ the ratio is at least
+\[1-\frac{F_6}{2\zeta(3)}\,x^{-2}+O(x^{-4}),\]
+so the bound also fails for all large $x$ at every point of the six-dimensional moduli space with $F_6<0$.\end{theorem}
+\begin{proof}Put $A=4\pi\xi(8-D)>0$. The metric is the orthogonal sum of $\frac{D-1}{D-2}(d\log x)^2$, the metric of the $(D+1)$-dimensional moduli space, and the part of the axions, on which only $N$ depends. By \eqref{circ}, and since $p_2>p_1>0$, $F_D+C=Ax^{p_2}(1+O(x^{-(7-D)})+O(x^{-p_2}))$. The derivative with respect to $\log x$ is $p_2Ax^{p_2}(1+O(x^{-(7-D)}))$, and the gradient in the other directions is $O(x^{p_1})$. So
+\[|\nabla\log(F_D+C)|^2\to\frac{D-2}{D-1}\,p_2^2=\frac{(8-D)^2(D-1)}{D-2},\]
+and \eqref{b36} gives the ratio. For $D=5$ we have $p_2=4$, $p_1=2$, $A=2\zeta(3)$ and
+\[\partial_{\log x}\log(F_5+C)=4-\frac{2F_6}{A}x^{-2}+O(x^{-4}).\]
+The square times $\frac34$ is $12\bigl(1-\frac{F_6}{A}x^{-2}+O(x^{-4})\bigr)$. The bound is $12$, and the other directions only add to the slope. By Proposition~\ref{sign}, $F_6<0$ on an open set.\end{proof}
+
+The violation in $D=4$ and $3$ is a fixed factor at infinite distance. It is not a small correction and does not need a special point. Its meaning is simple: \eqref{def} then returns $\La\sim m^{(8-D)/6}$, a power of the Kaluza--Klein mass, and not the Planck mass $M_{D+1}\sim m^{1/(D-1)}$, which is the species scale in this limit and has slope $1/((D-1)(D-2))$. In $D=6$ the same thing happens, but the wrong slope is below the bound. In $D=7$ the two powers in \eqref{circ} coincide and $F_7=x^{6/5}(F_8+4\pi\log x+\text{const}+\dots)$ with a growing logarithm; \cite[eq.~3.45]{GRV} and \cite[Table~4]{GMRV} print it with the opposite sign, which seems to be a misprint.
+
+\emph{Two checks.} Each of the first two terms in \eqref{circ} must solve \eqref{lap} by itself. The program \texttt{exact\_exponents.py} confirms with exact fractions that they do. In string perturbation theory, a circle of radius $\rho$ in units of the self-dual radius gives, for $d\ge4$, $R_d=4\pi\xi(d-2)\rho^{d-2}+\rho R_{d-1}+\dots$, by unfolding \eqref{Rd}. With \eqref{pert} below and $|\nabla\log\rho|=1$ this leads to the same limits. Numerically, with $g_s^2=0.1$, one radius $\rho=10$ and the others self-dual, the ratio from tree level and one loop is $1.312$ in $D=4$ and $1.386$ in $D=3$.
+
+\section{Weak string coupling}
+Let $y$ be the square of the $D$-dimensional string coupling, $|\nabla\log y|^2=D-2$, and $T\in SO(d,d)/(SO(d)\times SO(d))$ the metric and $B$-field of the torus, $d=10-D$. For $3\le D\le7$ and $y\to0$ \cite[eq.~3.11 and Table~4]{GMRV}
+\begin{equation}\label{pert}F_D=y^{-6/(D-2)}\bigl[2\zeta(3)+y\,R_d(T)+N'\bigr],\end{equation}
+that is tree level, one loop, and terms that decrease faster than every power of $y$, with all derivatives.
+\begin{theorem}\label{weak}Let $3\le D\le7$. There is a non-empty open set of $T$ with $R_d(T)<0$. For each such $T$ and each constant $C$ the scale \eqref{def} with $F_D+C$ in place of $F_D$ violates \eqref{bound} for all sufficiently small $y$. For $C=0$ the ratio of slope and bound is
+\begin{equation}\label{excess}1+\frac{(D-2)\,|R_d(T)|}{6\,\zeta(3)}\,y+O(y^2).\end{equation}\end{theorem}
+\begin{proof}Insert \eqref{pert} in \eqref{lap}. On functions of $y$ and $T$ the Laplacian is $(D-2)\partial^2+b\,\partial+\Lap_T$ with $\partial=\partial_{\log y}$. The tree term fixes $b=6+(11-D)(8-D)$. The one-loop term then gives $\Lap_TR_d=-d(d-2)R_d$. $R_d$ is not identically zero, because it is unbounded for one large circle, and $SO(d,d;\Z)$ is a lattice for $d\ge3$. By Proposition~\ref{sign}, $R_d<0$ on a non-empty open set. Fix $T$ in it and put $q=yR_d/(2\zeta(3)+yR_d)<0$ for small $y$. Write $O(y^\infty)$ for terms that decrease faster than every power of $y$. Then
+\[|\nabla\log F_D|^2\ge(D-2)\Bigl(\frac6{D-2}-q\Bigr)^2+O(y^\infty)=\frac{36}{D-2}-12q+(D-2)q^2+O(y^\infty)>\frac{36}{D-2}.\]
+The derivatives with respect to $T$ add $O(y^2)$, which gives \eqref{excess}. For $F_D+C$ the derivative of $\log(F_D+C)$ with respect to $\log y$ is
+\[-\frac6{D-2}+\frac{yR_d+\frac{6C}{D-2}\,y^{6/(D-2)}}{2\zeta(3)+yR_d+Cy^{6/(D-2)}}+O(y^\infty).\]
+Since $\frac6{D-2}>1$, the second term is negative for small $y$ and of order $y$. The first term is negative too, so the square of the sum is larger than $36/(D-2)^2$.\end{proof}
+So the asymptotic slope $1/(D-2)$ of a weakly coupled string is still right. What fails is the inequality, since the limit is approached from above. In \cite{HVWW2} the same is found for $\Rf$ in $D=8$ and for $R^2$ in four dimensions with $\mathcal N=2$, where the correction is a logarithm from light states of the effective theory. For $D\le7$ the same states leave a negative constant in place of the logarithm.
+
+\emph{Examples.} At the square self-dual three-torus in $D=7$, $R_3=-16\log2$ exactly. $F_7$ vanishes at $y=0.2168$, and the ratio of slope and bound is $119.5$, $2.936$, $1.082$, $1.0077$ at $y=0.2$, $0.1$, $0.01$, $0.001$ (numerical; the value at $y=0.1$ with three programs). At the tori with $SO(2d)$ symmetry $R_d=-11.763$, $-5.545$, $-3.445$, $-2.332$, $-1.581$ for $d=3,\dots,7$ (numerical).
+
+\section{A positive replacement}\label{positive}
+In $D=10$ and $9$ the coefficient is a convergent sum of positive terms, and this is why it satisfies the bound. We keep this property.
+
+The moduli space has many descriptions by a weakly coupled string and many by M-theory on a torus. They are permuted by $\Gamma=E_{11-D}(\Z)$ ($SL(3,\Z)\times SL(2,\Z)$ in $D=8$). For a frame $\gamma$ let $\Ms^\gamma(\phi)$ be the string scale and $\Me^\gamma(\phi)$ the eleven-dimensional Planck mass, in $D$-dimensional Planck units. In one frame $\Ms=y^{1/(D-2)}$ and $\Me=v^{-1/(D-2)}$, where $v$ is the volume of the M-theory torus $T^{11-D}$ in units of the eleven-dimensional Planck length. For real $p$ and $c>0$ put
+\begin{equation}\label{Lp}\La_p^{-6p}=\sum_{\gamma\in P_1\backslash\Gamma}(\Ms^\gamma)^{-6p}+c\sum_{\gamma\in P_2\backslash\Gamma}(\Me^\gamma)^{-6p},\end{equation}
+where $P_1,P_2\subset\Gamma$ are the stabilisers of the two scales in one frame. The first sum is the Eisenstein series of the string vertex with $s=3p/2$, the second that of the vertex of the M-theory torus with $s=p$.
+\begin{theorem}\label{repl}Let $3\le D\le8$, $c>0$ and $p>1+\frac32(8-D)$. Then both sums converge, $\La_p$ is positive, smooth and invariant under $\Gamma$, and
+\[\frac{|\nabla\La_p|^2}{\La_p^2}<\frac1{D-2}\qquad\text{at every point of the moduli space.}\]\end{theorem}
+\begin{proof}\emph{Convergence.} An Eisenstein series of a maximal parabolic subgroup with fundamental weight $\lambda$ converges absolutely for $s>\langle\lambda,\varrho\rangle/\langle\lambda,\lambda\rangle$. For the first sum this is $p>1+\frac16(11-D)(8-D)$, for the second $p>1+\frac32(8-D)$, which is the stronger condition (for $D=8,\dots,3$: $p>1,\frac52,4,\frac{11}2,7,\frac{17}2$). Each term changes by at most a factor $e^{6pk\,\mathrm{dist}}$, with $k$ the length of its gradient vector below. So convergence is locally uniform, also after differentiation, and $\La_p$ is smooth.
+
+\emph{The bound.} The gradients of $\log\Ms^\gamma$ and $\log\Me^\gamma$ have constant length:
+\[|\nabla\log\Ms^\gamma|^2=\frac1{D-2},\qquad|\nabla\log\Me^\gamma|^2=\frac{11-D}{9(D-2)}<\frac1{D-2}.\]
+Write \eqref{Lp} as $\La_p^{-6p}=\sum_if_i$ with $f_i>0$, $f_i=\text{const}\cdot M_i^{-6p}$. Then
+\[\nabla\log\La_p=\frac{\sum_if_i\,\nabla\log M_i}{\sum_if_i}\]
+is a weighted average of vectors of length at most $1/\sqrt{D-2}$, and those of the second kind, which are shorter, have positive weight. So the average is shorter than $1/\sqrt{D-2}$.\end{proof}
+
+In $D=8$ and $7$ the sums can be written out. With $M\in SL(3)/SO(3)$ and $U$ in the upper half-plane, or $M\in SL(5)/SO(5)$, and up to constant factors (which also change $c$),
+\[\La_p^{-6p}=\sum_{m\in\Z^3\setminus0}(m^TMm)^{-3p/2}+c\sum_{(m,n)\ne0}\frac{U_2^p}{|m+nU|^{2p}}\quad(D=8,\ p>1),\]
+\[\La_p^{-6p}=\sum_{m\in\Z^5\setminus0}(m^TMm)^{-3p/2}+c\sum_{m\in\Z^5\setminus0}(m^TM^{-1}m)^{-p}\quad(D=7,\ p>\tfrac52).\]
+The next statement says that this function is a reasonable scale and not only a formal solution.
+\begin{prop}\label{comp}Let $D=8$ or $7$. There are constants $0<c_1<c_2$, depending on $p$ and $c$ only, with
+\[c_1\min_\gamma\{\Ms^\gamma,\Me^\gamma\}\le\La_p\le c_2\min_\gamma\{\Ms^\gamma,\Me^\gamma\}\]
+on the whole moduli space.\end{prop}
+\begin{proof}Let $\lambda_1$ be the length of a shortest vector of a lattice in $\RR^n$. Balls of radius $\lambda_1/2$ around the lattice points do not overlap, so at most $(1+2r/\lambda_1)^n$ vectors have length at most $r$. Sorting the vectors by $2^j\lambda_1\le|v|<2^{j+1}\lambda_1$ gives, for $2s>n$,
+\[2\lambda_1^{-2s}\le\sum_{v\ne0}|v|^{-2s}\le\lambda_1^{-2s}\sum_{j\ge0}(1+2^{j+2})^n2^{-2sj},\]
+and the last sum is finite. Each of the four sums above is of this form, with $n=3,2,5,5$. A shortest vector is primitive and belongs to one frame, the one with the smallest $\Ms^\gamma$ or $\Me^\gamma$. So $\La_p^{-6p}$ lies between constant multiples of $\max_\gamma\{(\Ms^\gamma)^{-6p},(\Me^\gamma)^{-6p}\}$.\end{proof}
+So $\La_p$ follows the lightest string scale or the lowest eleven-dimensional Planck mass, whichever is smaller, in every limit. For every $D$, $\La_p\to\min_\gamma\{\Ms^\gamma,\Me^\gamma\}$ as $p\to\infty$, since \eqref{Lp} is an $\ell^{6p}$ norm; $\La_p$ is a smooth form of this minimum.
+
+\emph{What the theorem does not say.} $\La_p$ is chosen, not derived from an amplitude, and $p$ and $c$ are free. We did not prove Proposition~\ref{comp} for $D\le6$. In $D=8$, $\La_p$ is an invariant alternative to the subtracted function of \cite{HVWW2}.
+
+\emph{Why eight is special.} In $D=10$ and $9$ the value $p=1$ is allowed and \eqref{Lp}, with a fixed $c$ (type IIB in $D=10$ has only the first sum), is the $\Rf$ coefficient itself. The first sum converges for $p>1+\frac16(11-D)(8-D)$. This limit reaches $p=1$ exactly at $D=8$, where the logarithm appears. For $D\le7$ the $\Rf$ coefficient is still the first sum at $p=1$, but by analytic continuation. The bound is lost where the continuation destroys the positivity.
+
+\section{Ten, nine and eight dimensions}\label{high}
+\emph{$D=10$ and $9$.} The argument of Theorem~\ref{repl} with $p=1$ gives \eqref{bound} for the $\Rf$ coefficient. For type IIB the inequality $|\nabla E_s|\le sE_s$ is used in \cite[eq.~3.7]{Mo} and credited there to \cite{MV}. We claim nothing here.
+
+\emph{$D=8$.} \cite{HVWW2} finds that the duality-invariant coefficient (its eq.~3.62) violates the bound in emergent string limits, because of a logarithm (eqs.~6.3 to 6.5), and replaces it by a function in which the logarithm is subtracted (eq.~6.8). It adds that the subtraction depends on the point of the moduli space and on the duality frame. Three numbers illustrate this. (i)~On the line $T=U=i$ without axions, with the constant $22\pi/3$ of \cite{BL}, the invariant coefficient passes the bound only when $1/y>9\cdot10^7$, with an excess of relative order $10^{-9}$ near there ($y$ is the square of the coupling). (ii)~If eq.~6.8 is used outside a reduced frame, the bound can fail: at $\tau=i$, $\nu=25$, $B=0$, $U=i$ the ratio of slope and bound is $1.0307$. In the reduced frame of the same point it is $0.676$. (iii)~At $9000$ sample points, each in a reduced frame, eq.~6.8 satisfies the bound. All three are numerical, (ii) with two programs. The function of eq.~6.8 is defined frame by frame and can jump when the reduced frame changes.
+
+\section{Discussion}
+\emph{Relation to the energy-dependent definition.} In \cite{BVW} the coefficients of the operators $R^n$ depend on the energy scale $\mu$, and $\La$ is the solution of $\La^{2-2n}\sim a_n(\phi,\La)/M^{D-2}$ (eq.~2 there). Massless loops contribute $\mu^{D-2n}$, a Kaluza--Klein tower contributes $m^{D-2n}$ for $\mu\ll m$, and for $\mu$ at the species scale the higher-dimensional Planck mass comes out. In \cite{BMW} $\La$ is given by a supremum over all operators (eq.~2.4), again with the coefficients evaluated at $\La$. Neither paper discusses the $\Rf$ coefficient for $D\le7$, its sign, or its slope. Theorem~\ref{circle} and Corollary~\ref{slope} are what one finds if the step from zero energy to $\La$ is left out. They are in line with these definitions and are no objection to them.
+
+\emph{Positivity.} A negative $F_D$ is no conflict with unitarity: for $D<8$ the massless box dominates $\Rf$ at low energy, and dispersion relations constrain the sum. This is said in \cite{BL}.
+
+\emph{An open question.} Keep the infrared cutoff: let $R_d^L=2\pi\int_{\tau_2<L}\Gamma_{d,d}$, with $L$ so large that it is positive, and $F^L=y^{-6/(D-2)}[2\zeta(3)+yR_d^L(T)]$. A short calculation shows that $F^L$ satisfies \eqref{b36} for all $y$ if and only if $|\nabla_T\log R_d^L|^2\le14-D$ at every $T$. Is this true? A proof would bring the bound close to the definition of \cite{BVW}, up to instantons.
+
+\section{Programs}
+All numbers above come from four short programs in the folder \texttt{programs}. No proof depends on them. \texttt{exact\_exponents.py} checks the exponents, eigenvalues and limits of convergence for $D=3,\dots,8$ in exact fractions. \texttt{fourier\_bessel.c} and \texttt{theta\_splitting.py} compute the $D=8$ and $D=7$ functions and their gradients in two different ways (Bessel expansion with analytic derivatives; theta functions with finite differences), and reproduce the values printed in \cite{HVWW2}. \texttt{replacement.c} evaluates $F_7$ and $\La_p$ with a third method. It reproduces the value of \cite{BL} at the lattice $D_5$, and finds the bound of Theorem~\ref{repl} satisfied at $700$ points in $D=7$ and $4000$ points in $D=8$. Each program contains a control that must fail, for instance a bound lowered to $0.9$ of its value.
+
+\section*{Acknowledgement}
+Artificial intelligence was used for assistance. The author takes responsibility for the content.
+
+\begin{thebibliography}{99}\small\setlength\itemsep{1pt}
+\bibitem{ACI} C.~Aoufia, A.~Castellano, L.~E.~Ib\'a\~nez, Laplacians in various dimensions and the swampland, arXiv:2506.03253.
+\bibitem{AGH} E.~Armanini, A.~Guerrieri, K.~H\"aring, Tracking string theory across dimensions, arXiv:2612.37743.
+\bibitem{BMW} A.~Bedroya, R.~K.~Mishra, M.~Wiesner, Density of states, black holes and the emergent string conjecture, arXiv:2405.00083.
+\bibitem{BVW} A.~Bedroya, C.~Vafa, D.~H.~Wu, The tale of three scales: the Planck, the species, and the black hole scales, arXiv:2403.18005.
+\bibitem{Bern1} Z.~Bern, L.~J.~Dixon, D.~C.~Dunbar, M.~Perelstein, J.~S.~Rozowsky, On the relationship between Yang--Mills theory and gravity and its implication for ultraviolet divergences, Nucl.\ Phys.\ B 530 (1998) 401--456, arXiv:hep-th/9802162.
+\bibitem{Bern2} Z.~Bern, J.~J.~M.~Carrasco, L.~J.~Dixon, H.~Johansson, R.~Roiban, Manifest ultraviolet behavior for the three-loop four-point amplitude of $\mathcal N=8$ supergravity, Phys.\ Rev.\ D 78 (2008) 105019, arXiv:0808.4112.
+\bibitem{BL} G.~Bossard, A.~Loty, Saturating unitarity bounds at U-duality symmetric points, JHEP 10 (2023) 110, arXiv:2308.02847.
+\bibitem{CCH} J.~Calder\'on-Infante, A.~Castellano, A.~Herr\'aez, The double EFT expansion in quantum gravity, arXiv:2501.14880.
+\bibitem{CHI2} A.~Castellano, A.~Herr\'aez, L.~E.~Ib\'a\~nez, On the species scale, modular invariance and the gravitational EFT expansion, arXiv:2310.07708.
+\bibitem{GMRV} M.~B.~Green, S.~D.~Miller, J.~G.~Russo, P.~Vanhove, Eisenstein series for higher-rank groups and string theory amplitudes, Commun.\ Number Theory Phys.\ 4 (2010) 551--596, arXiv:1004.0163.
+\bibitem{GRV} M.~B.~Green, J.~G.~Russo, P.~Vanhove, Automorphic properties of low energy string amplitudes in various dimensions, Phys.\ Rev.\ D 81 (2010) 086008, arXiv:1001.2535.
+\bibitem{HVWW1} D.~van de Heisteeg, C.~Vafa, M.~Wiesner, D.~H.~Wu, Moduli-dependent species scale, arXiv:2212.06841.
+\bibitem{HVW} D.~van de Heisteeg, C.~Vafa, M.~Wiesner, Bounds on species scale and the distance conjecture, arXiv:2303.13580.
+\bibitem{HVWW2} D.~van de Heisteeg, C.~Vafa, M.~Wiesner, D.~H.~Wu, Species scale in diverse dimensions, JHEP 05 (2024) 112, arXiv:2310.07213.
+\bibitem{MW} C.~M\oe glin, J.-L.~Waldspurger, Spectral Decomposition and Eisenstein Series, Cambridge University Press, 1995.
+\bibitem{Mo} A.~Mohseni, Type IIB moduli space and its symmetry points from the four-graviton amplitude, arXiv:2612.11903.
+\bibitem{MV} A.~Mohseni, C.~Vafa, Symmetry points of $\mathcal N=1$ modular geometry, arXiv:2510.19927.
+\bibitem{Pi} B.~Pioline, $R^4$ couplings and automorphic unipotent representations, JHEP 03 (2010) 116, arXiv:1001.3647.
+\end{thebibliography}
+\end{document}

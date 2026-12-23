@@ -1,0 +1,36 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh requires the line "RESULT ALL CHECKS PASSED" in the whole output of the program, exactly one RESULT line,
+# and stops if the program ends with an error or if the word FAILED or VIOLATION occurs. "shell: bash" sets pipefail.
+jobs:
+  programs:
+    name: Exponents, D = 8 and 7 functions, one-loop integrals, replacement
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - name: Exact exponents
+        run: ./run_and_check.sh python3 exact_exponents.py
+      - name: Bessel expansions
+        run: cc -O2 -o fourier_bessel fourier_bessel.c -lm && ./run_and_check.sh ./fourier_bessel
+      - name: Theta functions and one-loop integrals
+        run: ./run_and_check.sh python3 theta_splitting.py
+      - name: The replacement
+        run: cc -O2 -o replacement replacement.c -lm && ./run_and_check.sh ./replacement
+      - name: The wrapper rejects a program that does not pass
+        run: |
+          if ./run_and_check.sh echo "RESULT NOT PASSED"; then exit 1; fi
+          if ./run_and_check.sh bash -c 'echo "RESULT ALL CHECKS PASSED"; exit 1'; then exit 1; fi
